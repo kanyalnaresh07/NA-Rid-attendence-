@@ -1,0 +1,7 @@
+{
+  "name": "NA-RID (ATDC) Tracker",
+  "description": "Department attendance summary dashboard with role-based login.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
